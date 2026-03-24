@@ -13,5 +13,4 @@ int main(){
     int b=10;
     p=&b;
     cout<<"change the pointer toward b="<<p<<endl;
-    cout<<*p<<endl;
 }
